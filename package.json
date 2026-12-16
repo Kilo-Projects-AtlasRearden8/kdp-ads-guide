@@ -1,0 +1,13 @@
+{
+  "name": "kdp-ads-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for KDP authors running Amazon Ads: campaign setup, keyword selection, budget caps, and reading reports.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
