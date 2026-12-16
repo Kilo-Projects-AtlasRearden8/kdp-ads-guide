@@ -6,15 +6,19 @@ Written for Dylan Asdale, registered nurse turned AI author and founder of Asdal
 
 ## What this is
 
-A beginner manual for KDP authors who want to run their own Amazon Ads instead of guessing at bids or paying an ad agency. It is written plainly, step by step, never condescendingly. You can read it without logging into an ad account, and you can print the campaign planner to work through on paper.
+A beginner manual for KDP authors who want to run their own Amazon Ads instead of guessing at bids or paying an ad agency. It is written plainly, step by step, never condescendingly — like a friend would explain it. You can read every page without logging into an ad account, and you can print the campaign planner to work through on paper.
 
-## Contents
+If you have never run an ad before, start with the campaign setup guide and work through the guides in order. If you already have a campaign running, jump to reading reports to make sense of your numbers.
 
-- docs/campaign-setup.md — creating your first Sponsored Products campaign
-- docs/keyword-selection.md — choosing keywords, match types, and negative keywords
-- docs/budget-caps.md — daily budgets, portfolio budgets, and spending limits
-- docs/reading-reports.md — understanding impressions, clicks, ACOS, and the search term report
-- static/campaign-planner.html — printable campaign planner
+## What's inside
+
+| Guide | What you'll learn |
+|-------|-------------------|
+| docs/campaign-setup.md | Create your first Sponsored Products campaign: naming, daily budget, automatic targeting, ad groups, and bids. |
+| docs/keyword-selection.md | Choose keywords, understand broad/phrase/exact match, use negative keywords, and build a list with free tools. |
+| docs/budget-caps.md | Set daily budgets, portfolio budgets, and bids so you never spend more than you intend while learning. |
+| docs/reading-reports.md | Understand impressions, clicks, CTR, CPC, sales, ACOS, and the search term report. |
+| static/campaign-planner.html | Printable one-page campaign planner to fill out before you launch. |
 
 ## Usage
 
@@ -61,9 +65,11 @@ Open `static/campaign-planner.html` in your browser and use your browser's print
 
 Beginner KDP authors who self-publish on Amazon Kindle Direct Publishing and manage small ad budgets of roughly $50–$500 per month themselves. You do not need prior advertising experience.
 
+Today, many new authors either guess at bids and burn through a budget with nothing to show for it, or pay an ad agency $500–$2,000 per month to manage simple campaigns. This manual gives you a free, plain-English alternative.
+
 ## Credit
 
-Created for Asdale Dynamics, LLC — beginner-friendly AI education, books and guides, and practical tools.
+Created for Asdale Dynamics, LLC — beginner-friendly AI education, books and guides, and practical tools that the LLC can publish or sell.
 
 ## License
 

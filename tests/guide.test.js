@@ -120,3 +120,21 @@ test("idea.md exists with VERDICT: BUILD", () => {
   const idea = read("idea.md");
   assert.ok(/^VERDICT: BUILD$/m.test(idea), "idea.md must end with VERDICT: BUILD");
 });
+
+test("README.md has required quality sections", () => {
+  const readme = read("README.md");
+  const required = [
+    "What this is",
+    "What's inside",
+    "Usage",
+    "Who this is for",
+    "Credit",
+    "License",
+  ];
+  for (const section of required) {
+    assert.ok(
+      new RegExp(`^#+\\s*${section.replace(/\*/g, "\\*")}`, "m").test(readme),
+      `README.md must have a "${section}" section`
+    );
+  }
+});
